@@ -40,6 +40,10 @@
   .switch a{color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:9px;
     padding:7px 16px;text-decoration:none;font-weight:600;font-size:.92rem;
     display:inline-block;direction:ltr}
+  .get{margin-top:20px}
+  .get a{background:var(--gold);color:var(--deep);border-radius:10px;padding:11px 24px;
+    text-decoration:none;font-weight:800;display:inline-block}
+  .get a:focus-visible,.switch a:focus-visible,.links a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   .divider{border:0;border-top:1px solid var(--line);margin:38px 0 4px}
   .muted{color:var(--muted);font-size:.9rem}
 </style>
@@ -50,6 +54,7 @@
   <img src="icon.png" alt="مصحف التدبّر">
   <h1>مصحف التدبّر</h1>
   <p>مصحف للقراءة والتدبّر — يعمل دون إنترنت</p>
+  <div class="get"><a href="https://play.google.com/store/apps/details?id=com.quran.tadabbur">حمّله من Google Play</a></div>
   <div class="switch"><a href="#english">English</a></div>
 </header>
 
@@ -63,7 +68,7 @@
       <li><strong>أحكام التجويد ملوّنة</strong> في نصّ الآيات (١٧ حكمًا)، وشاشة تشرح كل حكم وتريك مواضعه.</li>
       <li><strong>معاني الكلمات</strong> بالعربية، وترجمة كلمة بكلمة، وترجمات لخمس لغات مع النطق اللاتيني.</li>
       <li><strong>بحث يفهم العربية</strong>: بالإملاء الحديث أو الرسم العثماني، وبالجذر، مع إحصائيات الكلمة.</li>
-      <li><strong>تلاوات</strong> لـ١٣٣ قارئًا، مع تلاوة متتبِّعة يمشي تظليلُها مع القارئ كلمةً كلمة (لأربعة قرّاء)، واستئناف من حيث توقفت.</li>
+      <li><strong>تلاوات</strong> لـ١٣٣ قارئًا، مع تلاوة متتبِّعة يمشي تظليلُها مع القارئ كلمةً كلمة ويرجع معه إذا أعاد (لأربعة قرّاء)، واستئناف من حيث توقفت.</li>
       <li><strong>٥٢ قصة قرآنية</strong>، وخطة ختمة، ومساحة لتدوين تدبّراتك.</li>
     </ul>
   </section>
@@ -92,8 +97,8 @@
       كل مصدر مستعمل في التطبيق مذكور داخله في شاشة «المصادر والتراخيص» مع رخصته وأصحاب حقوقه،
       ومنها: النص القرآني وصور الصفحات، والتفاسير، والترجمات منسوبةً إلى مترجميها بالاسم،
       وأحكام التجويد، وجذور الكلمات من
-      <a href="https://corpus.quran.com">الكوربوس القرآني</a>، وتوقيت كلمات التلاوة من
-      <a href="https://github.com/cpfair/quran-align">quran-align</a> برخصة CC BY 4.0، وخط أميري برخصة SIL OFL.
+      <a href="https://corpus.quran.com">الكوربوس القرآني</a>، وخط أميري برخصة SIL OFL.
+      أما توقيت كلمات التلاوة فمن إنتاج التطبيق نفسه، لا يُعرض منه إلا ما اجتاز التحقّق.
     </p>
     <p>
       التطبيق <strong>مجاني، بلا إعلانات وبلا أي دخل</strong>، لأغراض تعليمية دعويّة.
@@ -101,6 +106,7 @@
   </section>
 
   <div class="links">
+    <a href="https://play.google.com/store/apps/details?id=com.quran.tadabbur">Google Play</a>
     <a href="privacy.html">سياسة الخصوصية</a>
     <a href="mailto:alomari.gp@gmail.com">الدعم والتواصل</a>
   </div>
@@ -117,7 +123,7 @@
       <li><strong>Tajweed rules coloured</strong> in the verse text (17 rules), with a screen explaining each rule and showing its occurrences.</li>
       <li><strong>Word meanings</strong> in Arabic, word-by-word translation, and translations in five languages plus Latin transliteration.</li>
       <li><strong>Search that understands Arabic</strong>: modern or Uthmani spelling, and by root, with word statistics.</li>
-      <li><strong>Recitations</strong> from 133 reciters, with follow-along highlighting that moves word by word with the reciter (four reciters), and resume where you stopped.</li>
+      <li><strong>Recitations</strong> from 133 reciters, with follow-along highlighting that moves word by word with the reciter and goes back with him when he repeats (four reciters), and resume where you stopped.</li>
       <li><strong>52 Quran stories</strong>, a khatmah plan, and a place to write your own reflections.</li>
     </ul>
     <p class="muted">The Quranic text, the tafsirs and the stories are in Arabic; the interface itself is available in
@@ -149,8 +155,8 @@
       Every source used in the app is credited inside it, on the “Sources &amp; Licenses” screen, together with its
       license and rights holders — including the Quranic text and page images, the tafsirs, the translations
       (each attributed to its translator by name), the tajweed markup, word roots from the
-      <a href="https://corpus.quran.com">Quranic Arabic Corpus</a>, recitation word timings from
-      <a href="https://github.com/cpfair/quran-align">quran-align</a> under CC BY 4.0, and the Amiri font under the SIL OFL.
+      <a href="https://corpus.quran.com">Quranic Arabic Corpus</a>, and the Amiri font under the SIL OFL.
+      The recitation word timings are produced by the app itself, and only verified timings are shown.
     </p>
     <p>
       The app is <strong>free, with no ads and no revenue of any kind</strong>, and is intended for educational use.
@@ -160,6 +166,7 @@
   <!-- dir=ltr على الصفّ نفسه: هو خارج القسم الإنجليزي فكان يرث اتجاه الصفحة،
        فينقلب ترتيب الروابط على قارئ الإنجليزية -->
   <div class="links" dir="ltr">
+    <a href="https://play.google.com/store/apps/details?id=com.quran.tadabbur">Get it on Google Play</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="mailto:alomari.gp@gmail.com">Support &amp; contact</a>
     <a href="#top" dir="rtl">العربية</a>
